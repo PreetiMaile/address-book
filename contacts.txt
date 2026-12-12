@@ -1,0 +1,7 @@
+Contact count = 6
+1	Preeti, 1234567890, preeti@gmail.com
+2	Mahesh, 8901234567, mahesh@gmail.com
+3	Aranav, 4567890123, aranav@gmail.com
+4	Priya, 3214567890, priya@gmail.com
+5	Meghana, 4567890321, meghana@gmail.com
+6	abc, 7666515303, abc@gmail.com
