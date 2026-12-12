@@ -26,7 +26,7 @@ A lightweight, menu-driven command-line Address Book application written in C11 
 
 ## 1. Project Title
 
-**Address Book (C CLI)** — Terminal-Based Contact Management System (`address-book-c`)
+**Address Book (C CLI)** — Terminal-Based Contact Management System (`address-book`)
 
 ---
 
@@ -117,7 +117,7 @@ flowchart TD
 ## 7. Project Folder Structure
 
 ```text
-address-book-c/
+address-book/
 ├── .gitignore          # Excludes compiled binaries, object files, IDE/OS metadata
 ├── CHANGELOG.md        # Version history and notable fixes
 ├── CONTRIBUTING.md     # Contribution and build guidelines
@@ -151,7 +151,7 @@ address-book-c/
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd address-book-c
+   cd address-book
    ```
 
 2. **Compile the executable**:
